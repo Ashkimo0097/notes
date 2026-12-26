@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>Quick Notes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icon-192.svg">
+  <link rel="apple-touch-icon" href="icon-192.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" hidden>
+    You are offline — notes are saved on this device.
+  </div>
+
+  <header class="app-header">
+    <h1>Quick Notes</h1>
+    <p class="subtitle">Saved privately on this device</p>
+  </header>
+
+  <main class="container">
+    <form id="note-form" class="note-form">
+      <textarea
+        id="note-input"
+        placeholder="Write a note..."
+        rows="3"
+        required
+      ></textarea>
+      <button type="submit" class="btn-primary">Add Note</button>
+    </form>
+
+    <section aria-label="Saved notes">
+      <div class="list-header">
+        <span id="note-count">0 notes</span>
+        <button id="clear-btn" class="btn-link" type="button" hidden>Clear all</button>
+      </div>
+      <ul id="notes-list" class="notes-list"></ul>
+      <p id="empty-state" class="empty-state">No notes yet. Add your first note above!</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
